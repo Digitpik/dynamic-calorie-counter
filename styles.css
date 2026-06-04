@@ -1,0 +1,151 @@
+:root {
+  --light-gray: #f5fefd;
+  --dark-blue: #0a0a23;
+  --fcc-blue: #1b1b32;
+  --light-yellow: #fecc4c;
+  --dark-yellow: #fe9c11;
+}
+
+body {
+  font-family: "Lato", Helvetica, Arial, sans-serif;
+  font-size: 18px;
+  background-color: var(--fcc-blue);
+  color: var(--light-gray);
+  margin: 0;
+}
+
+h1 {
+  text-align: center;
+}
+
+.container {
+  width: 90%;
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: var(--dark-blue);
+  border: 2px solid var(--light-gray);
+  border-radius: 5px;
+}
+
+label,
+legend {
+  font-weight: bold;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+}
+
+input,
+select,
+button {
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+input[type="number"],
+select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  box-sizing: border-box;
+  background-color: var(--fcc-blue);
+  color: var(--light-gray);
+  border: 1px solid var(--light-gray);
+}
+
+fieldset {
+  border: none;
+  border-bottom: 1px solid var(--light-gray);
+  padding: 10px 0;
+  margin-bottom: 10px;
+}
+
+.input-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.input-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 5px;
+}
+
+.input-row label {
+  margin-top: 0;
+  flex: 1;
+}
+
+.input-row input {
+  flex: 2;
+}
+
+.controls {
+  margin: 15px 0;
+}
+
+.controls span {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+.controls label {
+  margin-top: 0;
+}
+
+.controls select {
+  flex: 1;
+}
+
+button {
+  cursor: pointer;
+  background-color: var(--light-yellow);
+  color: var(--dark-blue);
+  border: none;
+  padding: 10px 15px;
+  font-weight: bold;
+  transition: background-color 0.2s ease;
+  margin-top: 10px;
+}
+
+button:hover {
+  background-color: var(--dark-yellow);
+}
+
+button[type="submit"] {
+  width: 100%;
+  background-color: var(--light-gray);
+  color: var(--dark-blue);
+}
+
+button[type="submit"]:hover {
+  background-color: #e0e0e0;
+}
+
+.output {
+  margin-top: 20px;
+  padding: 15px;
+  border: 1px solid var(--light-gray);
+  border-radius: 5px;
+  background-color: var(--fcc-blue);
+  text-align: center;
+}
+
+.hide {
+  display: none;
+}
+
+.surplus {
+  color: #ff3333;
+  font-weight: bold;
+}
+
+.deficit {
+  color: #33cc33;
+  font-weight: bold;
+}
